@@ -26,6 +26,10 @@ Mi objetivo es asegurar que cada producto no solo funcione, sino que alcance su 
 * **Descripción:** Plataforma nativa de rehabilitación física profesional, impulsada por IA local y centrada en la privacidad. Genera planes de recuperación progresivos analizando informes médicos.
 * **Stack:** Swift, SwiftUI, SwiftData, CoreML, NaturalLanguage.
 
+#### 📊 [FinWealthAi](https://github.com/gtrujillovdev-cyber/FinWealthAi)
+* **Descripción:** Gestión Patrimonial Inteligente en iOS. App de finanzas personales que integra modelos de predicción locales para análisis de gastos y optimización de presupuestos, respaldada por una robusta suite de QA con +80% de cobertura de tests.
+* **Stack:** Swift, SwiftUI, XCUITest, SnapshotTesting, SwiftData, CoreML.
+
 #### 🚲 [Biked](https://github.com/gtrujillovdev-cyber/Biked-)
 * **Descripción:** Buscador premium de geometría y tallas de bicicletas de gama alta integrado con scrapers automáticos y base de datos cloud.
 * **Stack:** Swift, SwiftUI, Supabase (PostgreSQL), Python Web Scrapers.
