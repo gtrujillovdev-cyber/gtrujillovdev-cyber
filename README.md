@@ -2,7 +2,7 @@
 
 ### Systems & Software Quality Engineer | Desarrollador iOS Junior | Especialista en Infraestructura e IA
 
-Me considero un profesional de la tecnología enfocado en la **eficiencia**, la **robustez técnica** y la **calidad del software**. Mi trayectoria combina la disciplina, liderazgo y resolución bajo presión (adquiridas como **Nº 1 militar de mi promoción**) con una sólida base en el ecosistema **iOS**, **QA Automation (SDET)** y **DevOps**. 
+Me considero un profesional de la tecnología enfocado en la **eficiencia**, la **robustez técnica** y la **calidad del software**. Mi trayectoria combina la disciplina, liderazgo y resolución bajo presión, con una sólida base en el ecosistema **iOS**, **QA Automation (SDET)** y **DevOps**. 
 
 Mi objetivo es asegurar que cada producto no solo funcione, sino que alcance su máximo nivel de excelencia técnica y escalabilidad.
 
